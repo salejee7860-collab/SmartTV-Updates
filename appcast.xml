@@ -1,6 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"
- xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
  <channel>
   <title>SmartTV Updates</title>
   <item>
@@ -8,11 +7,7 @@
    <sparkle:version>510</sparkle:version>
    <sparkle:shortVersionString>5.1</sparkle:shortVersionString>
    <description>Improved application launching and detection.</description>
-   <enclosure
-    url="https://github.com/salejee7860-collab/SmartTV-Updates/releases/download/main/SmartTV-5.1.zip"            
-    sparkle:edSignature="ciDyYRn7mV9CrCURNJb+Z52/p1GsrX8sIehBkDjm5W36pLy2Qi3ZTVMLAcPs097UOeUtDeJaIg4EK1/R8nBtAg=="
-    length="1771815"
-    type="application/octet-stream"/>
+   <enclosure url="https://github.com/salejee7860-collab/SmartTV-Updates/releases/download/main/SmartTV-5.1.zip" sparkle:edSignature="ciDyYRn7mV9CrCURNJb+Z52/p1GsrX8sIehBkDjm5W36pLy2Qi3ZTVMLAcPs097UOeUtDeJaIg4EK1/R8nBtAg==" length="1771815" type="application/octet-stream" />
   </item>
- </channel>
+ <item><title>SmartTV 5.2</title><sparkle:version>520</sparkle:version><sparkle:shortVersionString>5.2</sparkle:shortVersionString><description>SmartTV 5.2 release</description><enclosure url="https://github.com/salejee7860-collab/SmartTV-Updates/releases/download/v5.2/SmartTV-5.2.zip" sparkle:edSignature="gmfi6Qht1C+Csn4NqUaZfbqkOJivum5I9QTHFXQo57jdWb0RnxmNqbR2U6Frw+GQ1l/HicEvQgOHPXSPgUK6Cg==" length="1771814" type="application/octet-stream" /></item></channel>
 </rss>
