@@ -1,9 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"
-     xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
-    <channel>
-        <title>SmartTV Updates</title>
-        <description>Official SmartTV software updates</description>
-        <language>en</language>
-    </channel>
+ xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+ <channel>
+  <title>SmartTV Updates</title>
+  <item>
+   <title>SmartTV 5.1</title>
+   <sparkle:version>510</sparkle:version>
+   <sparkle:shortVersionString>5.1</sparkle:shortVersionString>
+   <description>Improved application launching and detection.</description>
+   <enclosure
+    url="https://github.com/salejee7860-collab/SmartTV-Updates/releases/download/v5.1/SmartTV-5.1.zip"
+    sparkle:edSignature="ciDyYRn7mV9CrCURNJb+Z52/p1GsrX8sIehBkDjm5W36pLy2Qi3ZTVMLAcPs097UOeUtDeJaIg4EK1/R8nBtAg=="
+    length="1771815"
+    type="application/octet-stream"/>
+  </item>
+ </channel>
 </rss>
