@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
  <channel>
-  <title>SmartTV Updates</title>
+  <item><title>SmartTV 5.5</title><sparkle:version>550</sparkle:version><sparkle:shortVersionString>5.5</sparkle:shortVersionString><enclosure url="https://github.com/salejee7860-collab/SmartTV-Updates/releases/download/v5.5/SmartTV-5.5.zip" sparkle:edSignature="gjv4O6zFrTZ+zE4femygCOURbV5+6LLoEfezLyX0bKllXiRWqFJp7pPEnEhYHGEraUk/YJB+WTDzs7304/tXCQ==" length="1793956" type="application/octet-stream" /></item><title>SmartTV Updates</title>
   <item>
    <title>SmartTV 5.1</title>
    <sparkle:version>510</sparkle:version>
